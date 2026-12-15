@@ -40,44 +40,23 @@
     <Folder>
       <name>Cable Outage</name>
       <Placemark>
-        <name>CABLE OUTAGE - COLBORNE - L3K***</name>
-        <description><![CDATA[Location: L3K2T4, L3K 1J2, L3K 2G3<br>Date Reported: Nov 19, 2026, 5:05:00 AM PST<br>Estimated Time of Repair: NO ETR]]></description>
+        <name>Cable Internet Outage - Bradford, ON</name>
+        <description><![CDATA[Location: L3Z 2G5, L3Z 3B2<br>Date Reported: Dec 11, 2026, 9:00:00 PM PST<br>Estimated Time of Repair: No ETR]]></description>
         <styleUrl>#icon-1725-A52714</styleUrl>
         <ExtendedData>
           <Data name="Location">
-            <value>L3K2T4, L3K 1J2, L3K 2G3</value>
+            <value>L3Z 2G5, L3Z 3B2</value>
           </Data>
           <Data name="Date Reported">
-            <value>1795093500000000</value>
+            <value>1797051600000000</value>
           </Data>
           <Data name="Estimated Time of Repair">
-            <value>NO ETR</value>
+            <value>No ETR</value>
           </Data>
         </ExtendedData>
         <Point>
           <coordinates>
-            -79.2748893,42.871391,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>CABLE OUTAGE - OTTAWA - K1N***</name>
-        <description><![CDATA[Location: K1N 6G1, K1N 7W1, K1N 6K2, K1N 6M4<br>Date Reported: Nov 19, 2026, 7:31:00 AM PST<br>Estimated Time of Repair: NO ETR]]></description>
-        <styleUrl>#icon-1725-A52714</styleUrl>
-        <ExtendedData>
-          <Data name="Location">
-            <value>K1N 6G1, K1N 7W1, K1N 6K2, K1N 6M4</value>
-          </Data>
-          <Data name="Date Reported">
-            <value>1795102260000000</value>
-          </Data>
-          <Data name="Estimated Time of Repair">
-            <value>NO ETR</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -75.6825741,45.428678,0
+            -79.5696507,44.1104849,0
           </coordinates>
         </Point>
       </Placemark>
